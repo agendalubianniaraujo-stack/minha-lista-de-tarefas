@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div class="eyebrow">ORGANIZAÇÃO PESSOAL</div>
+      <h1>Minha lista de tarefas</h1>
+      <p>Organize seu dia, uma tarefa de cada vez.</p>
+    </header>
+
+    <section class="task-panel" aria-labelledby="task-heading">
+      <h2 id="task-heading">Adicionar tarefa</h2>
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">Digite uma tarefa</label>
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Ex.: Estudar JavaScript"
+          maxlength="120"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="add-button">Adicionar</button>
+      </form>
+
+      <div class="summary" aria-live="polite">
+        <span id="task-count">0 tarefas</span>
+        <span id="completed-count">0 concluídas</span>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-label="Lista de tarefas">
+        <li id="empty-state" class="empty-state">
+          <span class="empty-icon" aria-hidden="true">✓</span>
+          <strong>Nenhuma tarefa por enquanto</strong>
+          <span>Digite uma tarefa acima para começar.</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="app-footer">
+      <span>Feito com HTML, CSS e JavaScript.</span>
+    </footer>
+  </main>
+</body>
+</html>
